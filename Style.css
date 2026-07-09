@@ -1,0 +1,63 @@
+* {
+  margin: 0%;
+  padding: 0%;
+}
+
+body {
+  background: linear-gradient(90deg, #4203a9, #90bafc);
+}
+.container {
+  margin-left: 6rem;
+  margin-top: 8rem;
+}
+
+.heading1 {
+  font-size: 3rem;
+  color: #ffffff;
+}
+.heading2 {
+  font-size: 3rem;
+  margin-top: 1rem;
+  color: #ffff76;
+}
+.age-convertor {
+  width: 50%;
+  max-width: 28rem;
+  height: 5rem;
+  background: rgb(255, 255, 255, 0.3);
+  margin-top: 1rem;
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap:1rem;
+  padding-left: 1rem ;
+  padding-right: 1rem;
+}
+.para p {
+  margin-top: 2rem;
+  font-size: 1.25rem;
+  color: white;
+}
+
+.input {
+  width: 18rem;
+  height: 2.5rem;
+
+  background-color: white;
+  opacity: 100%;
+  outline: none;
+  border: none;
+  border-radius: 0.25rem;
+  padding-right: 0.5rem;
+  padding-left: 1rem;
+}
+.age-convertor button {
+  height: 2.5rem;
+  padding-left: 1rem;
+  padding-right: 1rem;
+  background-color: #ffff76;
+  border-radius: 0.25rem;
+  border: none;
+
+}
